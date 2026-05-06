@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>AI Legal Document Generator | Global Legal Documents</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    </head>
+
+    <body class="bg-[#0a0a0a] text-white">
+
+        <!-- NAVBAR  -->
+        <header class="navbar fixed top-0 left-0 right-0 z-[1000] bg-[#0a0a0a] border-b border-[#1a1a1a] p-[5px]"
+            id="navbar">
+            <div class="max-w-[1200px] mx-auto px-6 h-14 flex items-center justify-between">
+
+                <a href="#" class="flex items-center gap-[10px] no-underline">
+                    <img class="w-8 h-8 rounded-lg shrink-0" src="logo.png" alt="logo">
+                    <span class="font-bold text-[17px] text-white">DocGenAI</span>
+                </a>
+
+
+                <nav class="hidden md:flex gap-8">
+                    <a href="#how" class="text-[#ccc] text-sm no-underline transition-colors duration-200">How It
+                        Works</a>
+                    <a href="#docs" class="text-[#ccc] text-sm no-underline">Documents</a>
+                    <a href="#pricing" class="text-[#ccc] text-sm no-underline">Pricing</a>
+                </nav>
+
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="#" class="text-white text-sm font-medium no-underline">Sign In</a>
+                    <a href="#"
+                        class="bg-[#e8391e] text-white font-semibold text-xs px-[15px] py-2 rounded-[10px] inline-block no-underline whitespace-nowrap hover:bg-[#cf2f14]">Sign
+                        Up</a>
+                </div>
+
+                <!-- Mobil burger -->
+                <button class="md:hidden flex flex-col gap-[5px] p-2 cursor-pointer bg-transparent border-none"
+                    onclick="toggleMenu()">
+                    <span class="block w-5 h-[2px] bg-white"></span>
+                    <span class="block w-5 h-[2px] bg-white"></span>
+                    <span class="block w-5 h-[2px] bg-white"></span>
+                </button>
+            </div>
+
+            <!-- dropdown -->
+            <div id="mobile-menu"
+                class="hidden flex flex-col items-center gap-4 px-6 pb-5 pt-2 bg-[#0a0a0a] border-t border-[#1a1a1a]">
+                <a href="#how" class="text-[#ccc] text-sm no-underline" onclick="toggleMenu()">How It Works</a>
+                <a href="#docs" class="text-[#ccc] text-sm no-underline" onclick="toggleMenu()">Documents</a>
+                <a href="#pricing" class="text-[#ccc] text-sm no-underline" onclick="toggleMenu()">Pricing</a>
+                <div class="flex flex-col items-center gap-4 pt-2">
+                    <a href="#"
+                        class="text-white text-sm font-medium no-underline border-2 px-[14px] py-2 rounded-[10px]">Sign
+                        In</a>
+                    <a href="#"
+                        class="bg-[#e8391e] text-white font-semibold text-xs px-[15px] py-2 rounded-[10px] inline-block no-underline hover:bg-[#cf2f14]">Sign
+                        Up</a>
+                </div>
+            </div>
+        </header>
+
+        <!--  HERO -->
+        <section class="hero-bg bg-[#0a0a0a] relative overflow-hidden pt-20 min-h-screen flex items-center">
+            <div class="max-w-[1200px] mx-auto px-6 py-20 w-full relative z-[1]">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-[60px] items-center">
+
+                    <div>
+                        <div class="inline-flex items-center gap-2 border border-[#333] rounded-full py-[5px] pr-[14px] pl-[10px] mb-8"
+                            style="background:#e8391e96">
+                            <span class="trust-dot pulse"></span>
+                            <span class="text-[13px] text-[#ccc]">Trusted by 10,000+ companies</span>
+                        </div>
+
+                        <h1 class="text-[40px] sm:text-[52px] md:text-[62px] font-black leading-[1.05] mb-5 text-white">
+                            Legal Docs<br>
+                            <span class="text-[#e8391e]">in Minutes</span>
+                        </h1>
+                        <p class="text-base text-[#999] leading-relaxed max-w-[440px] mb-9">
+                            Generate compliant NDAs, contracts, and policies with AI. Fast, affordable, and simple—no
+                            lawyer required.
+                        </p>
+                        <div class="flex gap-3 items-center flex-wrap">
+                            <a href="#"
+                                class="bg-[#e8391e] text-white font-semibold text-xs px-[15px] py-2 rounded-[10px] inline-block no-underline hover:bg-[#cf2f14]">Start
+                                Free</a>
+                            <a href="#"
+                                class="text-white text-sm font-medium no-underline border border-[#333] px-5 py-[10px] rounded-lg transition-colors duration-200">View
+                                Samples</a>
+                        </div>
+                    </div>
+
+                    <div class="hidden md:block">
+                        <div class="flex flex-col items-center justify-center relative bg-[#1a1a1a] border border-[rgba(180,30,10,0.25)] rounded-2xl overflow-hidden"
+                            style="background:linear-gradient(rgba(180,30,10,0.35) 0%,transparent 60%)">
+                            <div class="w-[300px] h-[500px] flex items-center justify-center">
+                                <img src="robort.png" alt="robort" />
+                            </div>
+                            <div class="absolute bottom-4 left-0 right-0 text-center text-xs text-[#666]">AI-Powered
+                                Document Generation</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROBLEM + SOLUTION  -->
+        <section class="bg-[#0a0a0a] px-6 py-20">
+            <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-[60px] items-start">
+
+                <div>
+                    <h2 class="text-[40px] md:text-[52px] font-black text-white mb-10">The Problem</h2>
+                    <div class="flex items-start gap-4 py-3">
+                        <span class="text-[32px] mt-[2px]">💰</span>
+                        <div>
+                            <div class="font-bold text-base text-white mb-1">Hiring lawyers is expensive</div>
+                            <div class="text-sm text-[#888]">Legal services can cost thousands for simple documents
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 py-3">
+                        <span class="text-[32px] mt-[2px]">🕐</span>
+                        <div>
+                            <div class="font-bold text-base text-white mb-1">Legal documents take time</div>
+                            <div class="text-sm text-[#888]">Traditional drafting takes weeks or months</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4 py-3">
+                        <span class="text-[32px] mt-[2px]">📖</span>
+                        <div>
+                            <div class="font-bold text-base text-white mb-1">Confusing legal language</div>
+                            <div class="text-sm text-[#888]">Complex jargon makes documents hard to understand</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#1a1a1a] border border-[#2a2a2a] rounded-xl p-8">
+                    <h2 class="text-[30px] md:text-[36px] font-black text-white mb-4">Our Solution</h2>
+                    <p class="text-sm text-[#999] leading-[1.7] mb-7">
+                        Our AI creates clear, ready-to-use legal documents tailored to your business in minutes. No
+                        legal jargon. No confusion. Just documents you can understand and use immediately.
+                    </p>
+                    <div class="flex items-center gap-[10px] text-sm font-medium mb-[10px]">
+                        <div
+                            class="w-5 h-5 min-w-[20px] rounded-full bg-[#e8391e] flex items-center justify-center text-[11px]">
+                            ✓</div>
+                        Save thousands on legal fees
+                    </div>
+                    <div class="flex items-center gap-[10px] text-sm font-medium mb-[10px]">
+                        <div
+                            class="w-5 h-5 min-w-[20px] rounded-full bg-[#e8391e] flex items-center justify-center text-[11px]">
+                            ✓</div>
+                        Get documents in minutes, not months
+                    </div>
+                    <div class="flex items-center gap-[10px] text-sm font-medium">
+                        <div
+                            class="w-5 h-5 min-w-[20px] rounded-full bg-[#e8391e] flex items-center justify-center text-[11px]">
+                            ✓</div>
+                        Clear, plain English language
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!--  HOW IT WORKS  -->
+        <section id="how" class="bg-[#0a0a0a] px-6 py-20">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-[60px]">
+                    <h2 class="text-[40px] md:text-[52px] font-black text-white mb-3">How It Works</h2>
+                    <p class="text-base text-[#888]">Simple, intuitive, and fast. Three steps to your legal documents.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 relative">
+                        <div class="text-[48px] font-black text-[#4a1a0a] leading-none mb-3">01</div>
+                        <h3 class="text-base font-bold text-white mb-2">Choose a Document Type</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Select from NDA, Contract, Privacy Policy,
+                            and more</p>
+                    </div>
+                    <div class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 relative">
+                        <div class="text-[48px] font-black text-[#4a1a0a] leading-none mb-3">02</div>
+                        <h3 class="text-base font-bold text-white mb-2">Answer Simple Questions</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Our AI asks just what it needs to know about
+                            your business</p>
+                    </div>
+                    <div class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 relative">
+                        <div class="text-[48px] font-black text-[#4a1a0a] leading-none mb-3">03</div>
+                        <h3 class="text-base font-bold text-white mb-2">Download or Edit Instantly</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Get your document ready to use or customize
+                            further</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOCUMENT TEMPLATES  -->
+        <section id="docs" class="bg-[#0a0a0a] px-6 py-20">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-14">
+                    <h2 class="text-[40px] md:text-[52px] font-black text-white mb-3">Document Templates</h2>
+                    <p class="text-base text-[#888]">Professional, attorney-reviewed templates for every business need
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-4 py-7 text-center cursor-pointer transition-all duration-200 hover:border-[#e8391e] hover:-translate-y-[2px]">
+                        <span class="text-[36px] mb-3 block">🤝</span>
+                        <div class="text-[13px] font-semibold text-white">NDA (Mutual)</div>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-4 py-7 text-center cursor-pointer transition-all duration-200 hover:border-[#e8391e] hover:-translate-y-[2px]">
+                        <span class="text-[36px] mb-3 block">🔐</span>
+                        <div class="text-[13px] font-semibold text-white">NDA (Non-Mutual)</div>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-4 py-7 text-center cursor-pointer transition-all duration-200 hover:border-[#e8391e] hover:-translate-y-[2px]">
+                        <span class="text-[36px] mb-3 block">📋</span>
+                        <div class="text-[13px] font-semibold text-white">Privacy Policy</div>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-4 py-7 text-center cursor-pointer transition-all duration-200 hover:border-[#e8391e] hover:-translate-y-[2px]">
+                        <span class="text-[36px] mb-3 block">⚖️</span>
+                        <div class="text-[13px] font-semibold text-white">Terms of Service</div>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-4 py-7 text-center cursor-pointer transition-all duration-200 hover:border-[#e8391e] hover:-translate-y-[2px]">
+                        <span class="text-[36px] mb-3 block">💼</span>
+                        <div class="text-[13px] font-semibold text-white">Freelance Contract</div>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-4 py-7 text-center cursor-pointer transition-all duration-200 hover:border-[#e8391e] hover:-translate-y-[2px]">
+                        <span class="text-[36px] mb-3 block">👥</span>
+                        <div class="text-[13px] font-semibold text-white">Employment Agreement</div>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-4 py-7 text-center cursor-pointer transition-all duration-200 hover:border-[#e8391e] hover:-translate-y-[2px]">
+                        <span class="text-[36px] mb-3 block">📞</span>
+                        <div class="text-[13px] font-semibold text-white">Consulting Agreement</div>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-4 py-7 text-center cursor-pointer transition-all duration-200 hover:border-[#e8391e] hover:-translate-y-[2px]">
+                        <span class="text-[36px] mb-3 block">📄</span>
+                        <div class="text-[13px] font-semibold text-white">Service Agreement</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEY FEATURES  -->
+        <section class="bg-[#1e1e1e] px-6 py-20">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-14">
+                    <h2 class="text-[40px] md:text-[52px] font-black text-white">Key Features</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-3">
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 transition-colors duration-200 hover:border-[#333]">
+                        <span class="text-[32px] mb-4 block">⚡</span>
+                        <h3 class="text-[15px] font-bold text-white mb-2">Attorney-reviewed templates</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Created by legal experts for accuracy and
+                            compliance</p>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 transition-colors duration-200 hover:border-[#333]">
+                        <span class="text-[24px] font-bold text-[#ccc] font-sans mb-4 block">US</span>
+                        <h3 class="text-[15px] font-bold text-white mb-2">US-business friendly</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Compliant with US laws and regulations</p>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 transition-colors duration-200 hover:border-[#333]">
+                        <span class="text-[32px] mb-4 block">📖</span>
+                        <h3 class="text-[15px] font-bold text-white mb-2">No legal jargon</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Clear, plain English everyone can understand
+                        </p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-8">
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 transition-colors duration-200 hover:border-[#333]">
+                        <span class="text-[32px] mb-4 block">✏️</span>
+                        <h3 class="text-[15px] font-bold text-white mb-2">Edit &amp; export anytime</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Customize documents to your specific needs
+                        </p>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 transition-colors duration-200 hover:border-[#333]">
+                        <span class="text-[32px] mb-4 block">🔒</span>
+                        <h3 class="text-[15px] font-bold text-white mb-2">Secure &amp; private</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Your documents are never shared or stored</p>
+                    </div>
+                    <div
+                        class="bg-[#141414] border border-[#222] rounded-xl px-6 py-7 transition-colors duration-200 hover:border-[#333]">
+                        <span class="text-[32px] mb-4 block">⚡</span>
+                        <h3 class="text-[15px] font-bold text-white mb-2">Instant generation</h3>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Get professional documents in under 5 minutes
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--  SECURITY / PRIVACY / US  -->
+        <section class="bg-[#0a0a0a] px-6 py-20">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+                    <div class="bg-[#1a1010] border border-[#2a1a1a] rounded-xl px-6 py-7">
+                        <span class="text-[28px] block mb-3">🔒</span>
+                        <h4 class="text-[15px] font-bold text-white mb-[6px]">Security</h4>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Enterprise-grade encryption protects your
+                            data</p>
+                    </div>
+                    <div class="bg-[#1a1010] border border-[#2a1a1a] rounded-xl px-6 py-7">
+                        <span class="text-[28px] block mb-3">🛡️</span>
+                        <h4 class="text-[15px] font-bold text-white mb-[6px]">Privacy</h4>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Your documents are never shared or retained
+                        </p>
+                    </div>
+                    <div class="bg-[#1a1010] border border-[#2a2a2a] rounded-xl px-6 py-7">
+                        <span class="text-[24px] font-black text-[#ccc] block mb-3 font-sans">US</span>
+                        <h4 class="text-[15px] font-bold text-white mb-[6px]">US-Focused</h4>
+                        <p class="text-[13px] text-[#888] leading-relaxed">Compliant with all US business regulations
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-[#1e1e1e] border border-[#2a2a2a] rounded-xl px-7 py-6">
+                    <div class="text-sm font-bold text-white mb-2">Important Disclaimer</div>
+                    <p class="text-[13px] text-[#888] leading-relaxed">This tool does not replace a licensed attorney.
+                        Documents generated are for informational purposes. For complex legal matters or specific legal
+                        advice, please consult with a qualified attorney.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING  -->
+        <section id="pricing" class="bg-[#0a0a0a] px-6 py-20">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-14">
+                    <h2 class="text-[36px] md:text-[52px] font-black text-white mb-3">Simple, Transparent Pricing</h2>
+                    <p class="text-base text-[#888]">Choose the plan that fits your needs</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-[960px] mx-auto">
+
+                    <!-- Starter -->
+                    <div class="bg-[#141414] border border-[#2a2a2a] rounded-2xl px-7 py-8 relative">
+                        <div class="text-base font-bold text-white mb-1">Starter</div>
+                        <div class="text-[13px] text-[#888] mb-5">Perfect for getting started</div>
+                        <div class="text-[48px] font-black text-white mb-5">$0</div>
+                        <a href="#"
+                            class="block text-center bg-transparent border border-[#333] text-white font-semibold text-sm py-3 rounded-lg no-underline mb-6 hover:border-[#666]">Get
+                            Started</a>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>1 document per month</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Watermarked documents</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Basic templates</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Email support</div>
+                    </div>
+
+                    <!-- Pro -->
+                    <div class="bg-[#141414] border-[1.5px] border-[#e8391e] rounded-2xl px-7 py-8 relative">
+                        <div
+                            class="inline-block bg-[#e8391e] text-white text-[11px] font-bold py-[3px] px-3 rounded-full tracking-[0.5px] uppercase mb-3">
+                            RECOMMENDED</div>
+                        <div class="text-xl font-black text-white mb-1">Pro</div>
+                        <div class="text-[13px] text-[#888] mb-5">For most small businesses</div>
+                        <div class="mb-5">
+                            <span class="text-[48px] font-black text-white">$29</span>
+                            <span class="text-sm text-[#888]">/month</span>
+                        </div>
+                        <a href="#"
+                            class="block text-center bg-[#e8391e] text-white font-semibold text-sm py-3 rounded-lg no-underline mb-6 hover:bg-[#cf2f14]">Start
+                            Free Trial</a>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Unlimited documents</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>No watermark</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Editable formats</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Priority support</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Advanced templates</div>
+                    </div>
+
+                    <!-- Business -->
+                    <div
+                        class="bg-[#141414] border border-[#2a2a2a] rounded-2xl px-7 py-8 relative sm:col-span-2 lg:col-span-1">
+                        <div class="text-base font-bold text-white mb-1">Business</div>
+                        <div class="text-[13px] text-[#888] mb-5">For growing teams</div>
+                        <div class="mb-5">
+                            <span class="text-[48px] font-black text-white">$79</span>
+                            <span class="text-sm text-[#888]">/month</span>
+                        </div>
+                        <a href="#"
+                            class="block text-center bg-transparent border border-[#333] text-white font-semibold text-sm py-3 rounded-lg no-underline mb-6 hover:border-[#666]">Contact
+                            Sales</a>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Everything in Pro</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Team access</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Client documents</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Priority support</div>
+                        <div class="flex items-center gap-[10px] text-sm text-[#ccc] py-[5px]"><span
+                                class="text-[#e8391e] text-sm font-bold">✓</span>Custom templates</div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ  -->
+        <section class="bg-[#0a0a0a] px-6 py-20">
+            <div class="max-w-[760px] mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-[32px] md:text-[42px] font-black text-white mb-2">Frequently Asked Questions</h2>
+                    <p class="text-[15px] text-[#888]">Everything you need to know</p>
+                </div>
+                <div id="faq" class="text-center mb-12 text-[20px] font-extrabold"> Burada Sizin Reklamınız ola
+                    bilərdi.. </div>
+            </div>
+        </section>
+
+        <!-- CTA  -->
+        <section class="px-6 py-[100px] text-center border-t border-[#e8391e90]"
+            style="background: linear-gradient(rgba(180,30,10,0.35) 0%, transparent 60%);">
+            <div class="max-w-[700px] mx-auto">
+                <h2 class="text-[36px] sm:text-[48px] md:text-[60px] font-black text-white leading-[1.05] mb-5">
+                    Stop Paying for<br>
+                    <span class="text-[#e8391e]">Basic Lawyers.</span>
+                </h2>
+                <p class="text-base text-[#aaa] mb-9">Generate professional, compliant legal documents today. No credit
+                    card required.</p>
+                <a href="#"
+                    class="bg-[#e8391e] text-white font-semibold text-base px-8 py-4 rounded-[10px] inline-block no-underline hover:bg-[#cf2f14]">Generate
+                    Your First Document</a>
+            </div>
+        </section>
+
+        <!--  FOOTER  -->
+        <footer class="bg-[#f5f4f0] px-6 pt-14 pb-7">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-10">
+
+                    <div class="col-span-2 md:col-span-1">
+                        <a href="#" class="flex items-center gap-[10px] no-underline mb-3">
+                            <img class="w-8 h-8 rounded-lg" src="logo.png" alt="logo">
+                            <span class="font-bold text-base text-[#111]">DocGenAI</span>
+                        </a>
+                        <p class="text-[13px] text-[#666] leading-relaxed">AI Legal Document Generator for US businesses
+                        </p>
+                    </div>
+
+                    <div>
+                        <div class="text-sm font-bold text-[#111] mb-[14px]">Product</div>
+                        <div class="flex flex-col gap-2 text-[#2e2d2d]">
+                            <a href="#">How It Works</a>
+                            <a href="#">Documents</a>
+                            <a href="#">Pricing</a>
+                            <a href="#">FAQ</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="text-sm font-bold text-[#111] mb-[14px]">Company</div>
+                        <div class="flex flex-col gap-2 text-[#2e2d2d]">
+                            <a href="#">About</a>
+                            <a href="#">Blog</a>
+                            <a href="#">Contact</a>
+                            <a href="#">Careers</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="text-sm font-bold text-[#111] mb-[14px]">Legal</div>
+                        <div class="flex flex-col gap-2 text-[#2e2d2d]">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Disclaimer</a>
+                            <a href="#">Contact Us</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="border-t border-[#ddd] pt-5 flex justify-center">
+                    <p class="text-xs text-[#999] text-center">
+                        © 2025 DocGenAI. All rights reserved. This tool does not replace a licensed attorney.<br>
+                        Developed by <a href="#" class="text-[#545454] font-bold">Codescandy</a> • Distributed by <a
+                            href="#" class="text-[#545454] font-bold">ThemeWagon</a>
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="ai.js"></script>
+
+    </body>
+
+</html>
